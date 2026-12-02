@@ -49,3 +49,6 @@ DOMAIN-SUFFIX,s7.ru
 DOMAIN-SUFFIX,pobeda.aero
 DOMAIN-SUFFIX,domclick.ru
 DOMAIN-SUFFIX,lenta.ru
+
+# RCSI internal test stand: reachable only through the work Cisco VPN, not via the proxy.
+DOMAIN-SUFFIX,rcsi.store

@@ -72,6 +72,7 @@ REQUIRED_MANUAL_RULES = {
     "DOMAIN-SUFFIX,pobeda.aero",
     "DOMAIN-SUFFIX,domclick.ru",
     "DOMAIN-SUFFIX,lenta.ru",
+    "DOMAIN-SUFFIX,rcsi.store",
 }
 REQUIRED_PROXY_RULES = {
     "DOMAIN-SUFFIX,telegram.org",
